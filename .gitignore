@@ -72,3 +72,8 @@ Temporary Items
 
 # Token store
 tokens.json
+# Local backups
+*.bak
+*_bkup
+*.bkup*
+*.save
