@@ -116,7 +116,7 @@ A MagicMirror Module for displaying your Strava data.
 
    ```bash
    cd ~/MagicMirror/modules
-   git clone https://github.com/ianperrin/MMM-Strava.git
+   git clone https://github.com/BerkSmash1984/MMM-Strava
    cd ~/MagicMirror/modules/MMM-Strava
    npm install --production
    ```
